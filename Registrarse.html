@@ -1,74 +1,79 @@
 <!DOCTYPE html>
 <html lang="es">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Registrarse</title>
-    <link rel="stylesheet" href="Registrarse.css">
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Método de Pago</title>
+  <link rel="stylesheet" href="pago.css">
 </head>
-
 <body>
-    <main class="auth-container">
+  <main class="container">
+    <form id="pagoForm">
+      <h1>Método de Pago</h1>
+      <p>Selecciona tu forma preferida de pago</p>
 
-        <section class="register-card">
+      <!-- Íconos -->
+      <div class="payment-icons">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/4/41/Visa_Logo.png" alt="Visa">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/0/04/Mastercard-logo.png" alt="Mastercard">
+      </div>
 
-            <div class="logo">
-                <img src="/recursos/MakPc_logo_n (1).png" alt="MakPC Logo">
-            </div>
+      <!-- Selector -->
+      <div class="field">
+        <label for="metodoPago">Método</label>
+        <select id="metodoPago" name="metodoPago" onchange="mostrarCampos()">
+          <option value="tarjeta">Tarjeta</option>
+          <option value="yape">Yape</option>
+          <option value="plin">Plin</option>
+        </select>
+      </div>
 
-            <header class="register-header">
-                <h1>Crea tu cuenta</h1>
-                <p>Únete y disfruta de tu experiencia</p>
-            </header>
+      <!-- Tarjeta -->
+      <div id="tarjeta" class="metodo-pago">
+        <div class="field">
+          <label for="nombreTarjeta">Nombre en la tarjeta</label>
+          <input type="text" id="nombreTarjeta" name="nombreTarjeta">
+        </div>
+        <div class="field">
+          <label for="numeroTarjeta">Número de tarjeta</label>
+          <input type="text" id="numeroTarjeta" name="numeroTarjeta">
+        </div>
+        <div class="flex">
+          <div class="field">
+            <label for="expMes">Mes</label>
+            <input type="text" id="expMes" name="expMes">
+          </div>
+          <div class="field">
+            <label for="expAno">Año</label>
+            <input type="text" id="expAno" name="expAno">
+          </div>
+          <div class="field">
+            <label for="cvv">CVV</label>
+            <input type="text" id="cvv" name="cvv">
+          </div>
+        </div>
+      </div>
 
-            <form action="/registro" method="POST" class="form">
+      <!-- Yape -->
+      <div id="yape" class="metodo-pago" style="display:none;">
+        <div class="field">
+          <label for="yapeNumero">Número asociado a Yape</label>
+          <input type="text" id="yapeNumero" name="yapeNumero">
+        </div>
+      </div>
 
-                <div class="field">
-                    <label for="nombre">Nombre</label>
-                    <input type="text" id="nombre" name="nombre" required>
-                </div>
+      <!-- Plin -->
+      <div id="plin" class="metodo-pago" style="display:none;">
+        <div class="field">
+          <label for="plinContacto">Número o correo asociado a Plin</label>
+          <input type="text" id="plinContacto" name="plinContacto">
+        </div>
+      </div>
 
-                <div class="field">
-                    <label for="apellido">Apellido</label>
-                    <input type="text" id="apellido" name="apellido" required>
-                </div>
+      <button type="submit" class="btn">Procesar Pago</button>
+    </form>
+  </main>
 
-                <div class="field">
-                    <label for="email">Correo electrónico</label>
-                    <input type="email" id="email" name="email" required>
-                </div>
-
-                <div class="field password-wrapper">
-                    <label for="password">Contraseña</label>
-                    <input type="password" id="password" name="password" required>
-                    <i class="bi bi-eye-fill toggle-pass" onclick="togglePass('password')"></i>
-                </div>
-
-                <div class="field password-wrapper">
-                    <label for="confirmar">Confirmar contraseña</label>
-                    <input type="password" id="confirmar" name="confirmar" required>
-                    <i class="bi bi-eye-fill toggle-pass" onclick="togglePass('confirmar')"></i>
-                </div>
-
-                <button type="submit" class="btn-submit">Registrarme</button>
-
-                <p class="login-text">
-                    ¿Ya tienes cuenta? <a href="login.html">Inicia sesión</a>
-                </p>
-
-            </form>
-        </section>
-    </main>
-
-    <script>
-        function togglePass(id) {
-            const field = document.getElementById(id);
-            field.type = field.type === "password" ? "text" : "password";
-        }
-    </script>
-
+  <script src="pago.js"></script>
 </body>
-
 </html>

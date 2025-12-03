@@ -1,0 +1,150 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* Fondo y contenedor principal */
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: #6392e8;
+}
+
+/* Formulario */
+.container form {
+    width: 700px;
+    padding: 40px;
+    background: #fff;
+    border-radius: 10px;
+}
+
+/* Filas y columnas */
+form .row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+.column {
+    flex: 1;
+    min-width: 280px;
+    padding: 0 10px;
+}
+
+/* Títulos */
+.column .title {
+    font-size: 22px;
+    font-weight: 600;
+    color: #8175d3;
+    text-transform: uppercase;
+    margin-bottom: 15px;
+}
+
+/* Inputs */
+.column .input-box {
+    margin: 15px 0;
+}
+
+.input-box span {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 500;
+    color: #333;
+}
+
+.input-box input,
+.input-box select {
+    width: 100%;
+    padding: 10px 15px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 15px;
+    outline: none;
+    transition: border 0.3s ease;
+}
+
+.input-box input:focus,
+.input-box select:focus {
+    border: 1px solid #8175d3;
+}
+
+/* Flex para inputs pequeños */
+.column .flex {
+    display: flex;
+    gap: 15px;
+}
+
+.flex .input-box {
+    margin-top: 5px;
+    flex: 1;
+}
+
+/* Íconos de pago */
+.payment-icons {
+    display: flex;
+    gap: 15px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    justify-content: flex-start;
+}
+
+.card-icon {
+    height: 40px;
+    transition: transform 0.3s ease;
+}
+
+.card-icon:hover {
+    transform: scale(1.1);
+}
+
+/* Métodos de pago dinámicos */
+.metodo-pago {
+    margin-top: 20px;
+}
+
+.metodo-pago .input-box {
+    margin-bottom: 15px;
+}
+
+/* Botón */
+form .btn {
+    width: 100%;
+    padding: 12px;
+    background: #8175d3;
+    border: none;
+    outline: none;
+    border-radius: 6px;
+    font-size: 17px;
+    color: #fff;
+    margin-top: 20px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+form .btn:hover {
+    background: #6a5acd;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .container form {
+        width: 95%;
+        padding: 20px;
+    }
+
+    .column {
+        min-width: 100%;
+    }
+
+    .payment-icons img {
+        height: 30px;
+    }
+}
+
+

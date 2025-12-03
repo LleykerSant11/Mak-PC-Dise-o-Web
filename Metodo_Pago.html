@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Formulario de Pago Responsive</title>
+  <link rel="stylesheet" href="Metodo_Pago.css">
+</head>
+
+<body>
+  <div class="container">
+    <form action="">
+      <div class="row">
+        <!-- Columna de Dirección -->
+        <div class="column">
+          <h3 class="title">Billing Address</h3>
+
+          <div class="input-box">
+            <span>Full Name :</span>
+            <input type="text" placeholder="Nombre completo">
+          </div>
+
+          <div class="input-box">
+            <span>Email :</span>
+            <input type="email" placeholder="example@example.com">
+          </div>
+
+          <div class="input-box">
+            <span>Address :</span>
+            <input type="text" placeholder="Room - Street - Locality">
+          </div>
+
+          <div class="input-box">
+            <span>City :</span>
+            <input type="text" placeholder="Perú">
+          </div>
+
+          <div class="flex">
+            <div class="input-box">
+              <span>State :</span>
+              <input type="text" placeholder="Tumbes">
+            </div>
+            <div class="input-box">
+              <span>Zip Code :</span>
+              <input type="number" placeholder="123 456">
+            </div>
+          </div>
+        </div>
+
+        <!-- Columna de Pago -->
+        <div class="column">
+          <h3 class="title">Payment</h3>
+
+          <!-- Selector de método -->
+          <div class="input-box">
+            <span>Método de pago :</span>
+            <select id="metodoPago" onchange="mostrarCampos()">
+              <option value="tarjeta">Tarjeta</option>
+              <option value="yape">Yape</option>
+              <option value="plin">Plin</option>
+            </select>
+          </div>
+
+          <!-- Tarjeta -->
+          <div id="tarjeta" class="metodo-pago">
+            <div class="input-box">
+              <span>Cards Accepted :</span>
+              <div class="payment-icons">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/4/41/Visa_Logo.png" alt="Visa" class="card-icon">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/0/04/Mastercard-logo.png" alt="Mastercard" class="card-icon">
+              </div>
+            </div>
+
+            <div class="input-box">
+              <span>Name on Card :</span>
+              <input type="text" placeholder="Mr. Jacob Aiden">
+            </div>
+
+            <div class="input-box">
+              <span>Credit Card Number :</span>
+              <input type="number" placeholder="1111 2222 3333 4444">
+            </div>
+
+            <div class="input-box">
+              <span>Exp. Month :</span>
+              <input type="text" placeholder="August">
+            </div>
+
+            <div class="flex">
+              <div class="input-box">
+                <span>Exp. Year :</span>
+                <input type="number" placeholder="2025">
+              </div>
+              <div class="input-box">
+                <span>CVV :</span>
+                <input type="number" placeholder="123">
+              </div>
+            </div>
+          </div>
+
+          <!-- Yape -->
+          <div id="yape" class="metodo-pago" style="display:none;">
+            <div class="input-box">
+              <span>Paga con Yape :</span>
+              <div class="payment-icons">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/5/55/Yape_logo.png" alt="Yape" class="card-icon">
+              </div>
+              <input type="text" placeholder="Número de celular asociado a Yape">
+            </div>
+          </div>
+
+          <!-- Plin -->
+          <div id="plin" class="metodo-pago" style="display:none;">
+            <div class="input-box">
+              <span>Paga con Plin :</span>
+              <div class="payment-icons">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/9/9a/Plin_logo.png" alt="Plin" class="card-icon">
+              </div>
+              <input type="text" placeholder="Número o correo asociado a Plin">
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <button type="submit" class="btn">Submit</button>
+    </form>
+  </div>
+
+  <script src="Metodo_Pago.js"></script>
+</body>
+</html>
+
+
+
