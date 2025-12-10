@@ -6,3 +6,4 @@ btnCategorias.addEventListener("click", () => {
     barraCategorias.classList.toggle("oculto");
     btnCategorias.setAttribute("aria-expanded", isHidden ? "true" : "false");
 });
+

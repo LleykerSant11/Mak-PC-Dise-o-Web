@@ -44,3 +44,58 @@ document.addEventListener('DOMContentLoaded', () => {
         }
     });
 });
+
+
+document.addEventListener('DOMContentLoaded', () => {
+    // 1. Selecciona los elementos clave usando sus IDs
+    const botonAbrirCarrito = document.getElementById('abrir-carrito'); 
+    const carritoLateral = document.getElementById('carrito-lateral'); 
+    const botonCerrarCarrito = document.getElementById('cerrar-carrito');
+    const overlay = document.getElementById('overlay');
+
+    // 2. Función para abrir el carrito
+    const abrirCarrito = (e) => {
+        // Previene la acción por defecto del enlace (evita que se recargue la página o vaya a #)
+        e.preventDefault(); 
+        
+        // Muestra el carrito deslizándolo (clase 'abierto' en CSS)
+        carritoLateral.classList.add('abierto');
+        
+        // Muestra el fondo oscuro
+        overlay.classList.add('activo');
+        overlay.classList.remove('oculto');
+        
+        // Opcional: Bloquea el scroll en el cuerpo de la página principal
+        document.body.style.overflow = 'hidden'; 
+    };
+
+    // 3. Función para cerrar el carrito
+    const cerrarCarrito = () => {
+        // Oculta el carrito
+        carritoLateral.classList.remove('abierto');
+        
+        // Oculta el fondo oscuro
+        overlay.classList.remove('activo');
+        overlay.classList.add('oculto');
+        
+        // Restaura el scroll en el cuerpo
+        document.body.style.overflow = ''; 
+    };
+
+    // 4. Asignar Event Listeners
+
+    // Abre el carrito cuando se hace clic en el enlace del carrito en el encabezado
+    if (botonAbrirCarrito) {
+        botonAbrirCarrito.addEventListener('click', abrirCarrito);
+    }
+
+    // Cierra el carrito cuando se hace clic en el botón 'X'
+    if (botonCerrarCarrito) {
+        botonCerrarCarrito.addEventListener('click', cerrarCarrito);
+    }
+    
+    // Cierra el carrito al hacer clic en el fondo oscuro (overlay)
+    if (overlay) {
+        overlay.addEventListener('click', cerrarCarrito);
+    }
+});

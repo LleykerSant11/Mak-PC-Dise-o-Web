@@ -16,7 +16,6 @@
                 <img src="/recursos/MakPc_logo.png" alt="Logo" width="40">
                 <span class="logo-text">Mak-PC</span>
             </div>
-
             <form class="formulario-busqueda">
                 <input type="search" class="entrada-busqueda" placeholder="¿Qué estás buscando?">
                 <button type="submit" class="btn-busqueda">
@@ -25,7 +24,7 @@
             </form>
 
             <nav class="nav-iconos">
-                <a href="#" class="navegacion usuario-link">
+                <a href="#" class="navegacion usuario-link" id="abrir-carrito">
                     <span class="icono"><i class="bi bi-cart"></i></span>
                     <span class="label">Carrito</span>
                 </a>
@@ -58,8 +57,8 @@
                 <h3>Computadoras de Escritorio</h3>
                 <p>Encuentra las mejores PC Gamer, de oficina y Workstations.</p>
                 <ul>
-                    <li><a href="#">PC Gamer Intel</a></li>
-                    <li><a href="#">PC Gamer AMD</a></li>
+                    <li><a href="#">Intel</a></li>
+                    <li><a href="#">AMD</a></li>
                     <li><a href="#">All in One</a></li>
                 </ul>
             </div>
@@ -68,147 +67,223 @@
                 <h3>Laptops y Portátiles</h3>
                 <p>Laptops ultraligeras, gaming y para estudiantes.</p>
                 <div class="grid-ejemplo">
-                    <a href="#">MacBook</a>
-                    <a href="#">Asus ROG</a>
-                    <a href="#">Lenovo Thinkpad</a>
+                    <ul>
+                        <li><a href="#">Asus</a></li>
+                        <li><a href="#">HP</a></li>
+                        <li><a href="#">Lenovo</a></li>
+                    </ul>
                 </div>
             </div>
 
             <div id="panel-impresoras" class="panel-info">
                 <h3>Impresión y Escaner</h3>
                 <p>Soluciones de tinta continua, láser y multifuncionales.</p>
+                <ul>
+                    <li><a href="#">Pisoelectrico</a></li>
+                    <li><a href="#">Laser</a></li>
+                    <li><a href="#">multifuncionales</a></li>
+                </ul>
             </div>
 
             <div id="panel-accesorios" class="panel-info">
                 <h3>Accesorios y Periféricos</h3>
                 <p>Teclados, mouse, auriculares y monitores.</p>
+                <ul>
+                    <li><a href="#">Teclados</a></li>
+                    <li><a href="#">Mouses</a></li>
+                    <li><a href="#">Auriculares</a></li>
+                    <li><a href="#">Monitores</a></li>
+                </ul>
             </div>
         </div>
     </header>
-    
+
 
     <div id="overlay" class="overlay oculto"></div>
 
-    <main>
-        <div class="intro-cool">
-            <h1>Bienvenido a Mak-PC</h1>
-            <p>Selecciona una categoría arriba para ver más.</p>
-        </div>
-    </main>
 
     <section class="banner-estatico">
-    <img src="recursos/baner_descuento.jpeg" alt="Banner Principal">
+        <img src="recursos/baner_descuento.jpeg" alt="Banner Principal">
     </section>
 
     <section class="productos-fullwidth">
-    <div class="productos">
-        <div class="producto">
-            <img src="recursos/producto1.jpg" alt="Producto 1">
-            <h3>Producto 1</h3>
-            <div class="marca">Marca A</div>
-            <div class="precio">$120</div>
-            <button>Comprar</button>
-        </div>
+        <div class="productos">
+            <div class="producto">
+                <img src="recursos/producto1.jpg" alt="Producto 1">
+                <h3>Producto 1</h3>
+                <div class="marca">Marca A</div>
+                <div class="precio">$120</div>
+                <button>Comprar</button>
+            </div>
 
-        <div class="producto">
-            <img src="recursos/producto2.jpg" alt="Producto 2">
-            <h3>Producto 2</h3>
-            <div class="marca">Marca B</div>
-            <div class="precio">$80</div>
-            <button>Comprar</button>
-        </div>
+            <div class="producto">
+                <img src="recursos/producto2.jpg" alt="Producto 2">
+                <h3>Producto 2</h3>
+                <div class="marca">Marca B</div>
+                <div class="precio">$80</div>
+                <button>Comprar</button>
+            </div>
 
-        <div class="producto">
-            <img src="recursos/producto3.jpg" alt="Producto 3">
-            <h3>Producto 3</h3>
-            <div class="marca">Marca C</div>
-            <div class="precio">$150</div>
-            <button>Comprar</button>
-        </div>
+            <div class="producto">
+                <img src="recursos/producto3.jpg" alt="Producto 3">
+                <h3>Producto 3</h3>
+                <div class="marca">Marca C</div>
+                <div class="precio">$150</div>
+                <button>Comprar</button>
+            </div>
 
-        <div class="producto">
-            <img src="recursos/producto4.jpg" alt="Producto 4">
-            <h3>Producto 4</h3>
-            <div class="marca">Marca D</div>
-            <div class="precio">$100</div>
-            <button>Comprar</button>
-        </div>
+            <div class="producto">
+                <img src="recursos/producto4.jpg" alt="Producto 4">
+                <h3>Producto 4</h3>
+                <div class="marca">Marca D</div>
+                <div class="precio">$100</div>
+                <button>Comprar</button>
+            </div>
 
-        <div class="producto">
-            <img src="recursos/producto4.jpg" alt="Producto 4">
-            <h3>Producto 4</h3>
-            <div class="marca">Marca D</div>
-            <div class="precio">$100</div>
-            <button>Comprar</button>
-        </div>
+            <div class="producto">
+                <img src="recursos/producto4.jpg" alt="Producto 4">
+                <h3>Producto 4</h3>
+                <div class="marca">Marca D</div>
+                <div class="precio">$100</div>
+                <button>Comprar</button>
+            </div>
 
-        <div class="producto">
-            <img src="recursos/producto4.jpg" alt="Producto 4">
-            <h3>Producto 4</h3>
-            <div class="marca">Marca D</div>
-            <div class="precio">$100</div>
-            <button>Comprar</button>
-        </div>
+            <div class="producto">
+                <img src="recursos/producto4.jpg" alt="Producto 4">
+                <h3>Producto 4</h3>
+                <div class="marca">Marca D</div>
+                <div class="precio">$100</div>
+                <button>Comprar</button>
+            </div>
 
-        
-    </div>
+
+        </div>
     </section>
 
-<section class="productos-fullwidth">
-    <div class="productos">
-        <div class="producto">
-            <img src="recursos/LAPTOP/LAPTOP LENOVO R3" alt="Producto 1">
-            <h3>Laptop LENOVO IPS3 15ABR8 15.6" AMD Ryzen 7 5825U 16GB 512GB</h3>
-            <div class="marca">LENOVO</div>
-            <div class="precio">s/ 2,353.00</div>
-            <button>Comprar</button>
-        </div>
+    <section class="productos-fullwidth">
+        <div class="productos">
+            <div class="producto">
+                <img src="recursos/LAPTOP/LAPTOP LENOVO R3" alt="Producto 1">
+                <h3>Laptop LENOVO IPS3 15ABR8 15.6" AMD Ryzen 7 5825U 16GB 512GB</h3>
+                <div class="marca">LENOVO</div>
+                <div class="precio">s/ 2,353.00</div>
+                <button>Comprar</button>
+            </div>
 
-        <div class="producto">
-            <img src="recursos/LAPTOP/LAPTOP HP R3.png" alt="Producto 2">
-            <h3>Laptop HP 15-FC0272LA AMD RYZEN™ 7 7730U 16GB RAM 512 GB SSD 15.6" FHD</h3>
-            <div class="marca"> HP </div>
-            <div class="precio">S/ 1,799</div>
-            <button>Comprar</button>
-        </div>
+            <div class="producto">
+                <img src="recursos/LAPTOP/LAPTOP HP R3.png" alt="Producto 2">
+                <h3>Laptop HP 15-FC0272LA AMD RYZEN™ 7 7730U 16GB RAM 512 GB SSD 15.6" FHD</h3>
+                <div class="marca"> HP </div>
+                <div class="precio">S/ 1,799</div>
+                <button>Comprar</button>
+            </div>
 
-        <div class="producto">
-            <img src="recursos/producto3.jpg" alt="Producto 3">
-            <h3> 3</h3>
-            <div class="marca">Marca C</div>
-            <div class="precio">$150</div>
-            <button>Comprar</button>
-        </div>
+            <div class="producto">
+                <img src="recursos/producto3.jpg" alt="Producto 3">
+                <h3> 3</h3>
+                <div class="marca">Marca C</div>
+                <div class="precio">$150</div>
+                <button>Comprar</button>
+            </div>
 
-        <div class="producto">
-            <img src="recursos/producto4.jpg" alt="Producto 4">
-            <h3>Producto 4</h3>
-            <div class="marca">Marca D</div>
-            <div class="precio">$100</div>
-            <button>Comprar</button>
-        </div>
+            <div class="producto">
+                <img src="recursos/producto4.jpg" alt="Producto 4">
+                <h3>Producto 4</h3>
+                <div class="marca">Marca D</div>
+                <div class="precio">$100</div>
+                <button>Comprar</button>
+            </div>
 
-        <div class="producto">
-            <img src="recursos/producto4.jpg" alt="Producto 4">
-            <h3>Producto 4</h3>
-            <div class="marca">Marca D</div>
-            <div class="precio">$100</div>
-            <button>Comprar</button>
-        </div>
+            <div class="producto">
+                <img src="recursos/producto4.jpg" alt="Producto 4">
+                <h3>Producto 4</h3>
+                <div class="marca">Marca D</div>
+                <div class="precio">$100</div>
+                <button>Comprar</button>
+            </div>
 
-        <div class="producto">
-            <img src="recursos/producto4.jpg" alt="Producto 4">
-            <h3>Producto 4</h3>
-            <div class="marca">Marca D</div>
-            <div class="precio">$100</div>
-            <button>Comprar</button>
-        </div>
+            <div class="producto">
+                <img src="recursos/producto4.jpg" alt="Producto 4">
+                <h3>Producto 4</h3>
+                <div class="marca">Marca D</div>
+                <div class="precio">$100</div>
+                <button>Comprar</button>
+            </div>
 
-        
-    </div>
+
+        </div>
     </section>
 
-        
+    <aside id="carrito-lateral" class="carrito-lateral">
+        <div class="carrito-encabezado">
+            <h2>Shopping cart</h2>
+            <button id="cerrar-carrito" class="btn-cerrar" aria-label="Cerrar carrito de compras">
+                <i class="bi bi-x-lg"></i>
+            </button>
+        </div>
+
+        <ul class="carrito-items">
+
+            <li class="carrito-item">
+                <img src="recursos/bolso1.jpg" alt="Throwback Hip Bag, color Salmon" class="item-imagen">
+
+                <div class="item-info">
+                    <p class="item-nombre">Throwback Hip Bag</p>
+                    <p class="item-metadata">
+                        <span class="item-color">Salmon</span>,
+                        <span class="item-qty">Qty 1</span>
+                    </p>
+                </div>
+
+                <div class="item-acciones">
+                    <span class="item-precio">$90.00</span>
+                    <button class="item-remover">Remove</button>
+                </div>
+            </li>
+
+            <li class="carrito-item">
+                <img src="recursos/bolso2.jpg" alt="Medium Stuff Satchel, color Blue" class="item-imagen">
+                <div class="item-info">
+                    <p class="item-nombre">Medium Stuff Satchel</p>
+                    <p class="item-metadata">
+                        <span class="item-color">Blue</span>,
+                        <span class="item-qty">Qty 1</span>
+                    </p>
+                </div>
+                <div class="item-acciones">
+                    <span class="item-precio">$32.00</span>
+                    <button class="item-remover">Remove</button>
+                </div>
+            </li>
+
+            <li class="carrito-item">
+                <img src="recursos/bolso3.jpg" alt="Zip Tote Basket, color White and black" class="item-imagen">
+                <div class="item-info">
+                    <p class="item-nombre">Zip Tote Basket</p>
+                    <p class="item-metadata">
+                        <span class="item-color">White and black</span>,
+                        <span class="item-qty">Qty 1</span>
+                    </p>
+                </div>
+                <div class="item-acciones">
+                    <span class="item-precio">$140.00</span>
+                    <button class="item-remover">Remove</button>
+                </div>
+            </li>
+        </ul>
+
+        <section class="carrito-resumen">
+            <div class="subtotal">
+                <span>Subtotal</span>
+                <span class="subtotal-valor">$262.00</span>
+            </div>
+            <p class="envio-nota">Shipping and taxes calculated at checkout.</p>
+            <button class="btn-checkout">Checkout</button>
+            <a href="#" class="continuar-compra">or Continue Shopping →</a>
+        </section>
+    </aside>
+
+
     <footer class="footer-principal">
         <div class="footer-contenido">
             <div class="footer-seccion">
