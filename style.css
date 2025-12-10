@@ -232,8 +232,9 @@ main {
     opacity: 0;
     pointer-events: none;
 }
+/* ===== FOOTER (Ajustes para el nuevo diseño) ===== */
 
-/* ===== FOOTER ===== */
+/* Mantener estilos originales: background, color, padding y margin-top: auto */
 .footer-principal {
     background-color: #00304E;
     color: white;
@@ -241,19 +242,30 @@ main {
     margin-top: auto;
 }
 
+/* Permitir hasta 4 secciones y centrar el contenido */
 .footer-contenido {
     max-width: 1400px;
     margin: 0 auto;
     display: flex;
-    justify-content: space-around;
+    justify-content: space-between;
+    /* Distribución del espacio más equilibrada */
     flex-wrap: wrap;
-    gap: 20px;
+    gap: 30px 20px;
+    /* Aumento de espacio vertical y horizontal */
+}
+
+.footer-seccion {
+    flex: 1;
+    /* Permite que las secciones crezcan */
+    min-width: 200px;
+    /* Ancho mínimo para evitar que se colapsen demasiado rápido */
 }
 
 .footer-seccion h4 {
     border-bottom: 2px solid #0096FF;
     padding-bottom: 10px;
     margin-bottom: 15px;
+    font-weight: 700;
 }
 
 .footer-seccion a {
@@ -267,6 +279,57 @@ main {
 .footer-seccion a:hover {
     color: white;
 }
+
+/* Estilos específicos para la sección de Ubicación y Contacto */
+.contacto-ubicacion p {
+    margin-bottom: 12px;
+    font-size: 0.95em;
+    color: #ccc;
+    line-height: 1.4;
+}
+
+.contacto-ubicacion i {
+    color: #0096FF;
+    /* Color de icono azul */
+    margin-right: 8px;
+}
+
+.contacto-ubicacion strong {
+    font-weight: 600;
+    color: white;
+}
+
+/* Estilos para los iconos de Redes Sociales */
+.redes-sociales {
+    margin-top: 15px;
+    display: flex;
+    gap: 15px;
+}
+
+.redes-sociales a {
+    display: inline-block;
+    color: white;
+    /* Color blanco para los iconos */
+    font-size: 1.4rem;
+    transition: color 0.2s;
+}
+
+.redes-sociales a:hover {
+    color: #0096FF;
+    /* Color azul al pasar el mouse */
+}
+
+/* Estilos para el Copyright */
+.info-legal .copyright {
+    margin-top: 20px;
+    font-size: 0.9em;
+    color: #ccc;
+}
+
+.info-legal .copyright p {
+    margin-bottom: 5px;
+}
+
 
 .banner-estatico {
     width: 100%;
